@@ -4,6 +4,6 @@
 
 # Hi, I’m Zahir.
 
-I’m an independent visual designer focused on social media ads, campaign posters, and event branding.
+I’m an independent visual designer focused on social media ads, campaign Visual Ads, and Product Visual Ads.
 
 [View my portfolio](https://mhdstdo.in/)
